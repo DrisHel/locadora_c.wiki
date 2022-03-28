@@ -1,0 +1,1 @@
+### Implemente um sistema para gerenciar um sistema de locadora de DVDs, realize o cadastro de Cliente, de DVD e de Locação. O sistema deverá contar com as estruturas “STRUCT” para armazenar as informações.
